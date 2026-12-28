@@ -250,6 +250,16 @@ h2 {
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
 }
 
+/* Картинка-ссылка на весь размер карточки, как остальные изображения */
+.project-card a.project-image {
+  display: block;
+}
+.project-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* Заголовок */
 .project-card h3 {
   margin: 0;
