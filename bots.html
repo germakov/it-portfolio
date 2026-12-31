@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Telegram-боты Германа Ермакова: примеры работ, ссылки на живых ботов и исходный код."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Telegram-боты — Герман Ермаков" />
+    <meta
+      property="og:description"
+      content="Примеры Telegram-ботов: ответы по документации, заявки, автоматизация общения с клиентами."
+    />
+    <title>Telegram-боты — Герман Ермаков</title>
+    <link rel="icon" type="image/x-icon" href="pictures/photo.svg">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap header">
+        <a class="brand" href="index.html" aria-label="На главную"
+          ><span class="avatar" id="avatar">ГЕ</span
+          ><span>Герман Ермаков</span></a
+        >
+        <nav class="nav" aria-label="Навигация">
+          <a href="index.html">Главная</a><a href="index.html#services">Услуги</a
+          ><a href="index.html#portfolio">Портфолио</a><a
+            href="bots.html"
+            aria-current="page"
+            >Боты</a
+          ><a href="index.html#about">Обо мне</a
+          ><a href="index.html#contacts">Контакты</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="top">
+        <div class="wrap">
+          <div class="eyebrow">Telegram-боты</div>
+          <h1>
+            Боты для заявок и общения.<br /><span class="gradient"
+              >Примеры работ.</span
+            >
+          </h1>
+          <p class="lead">
+            Боты отвечают на частые вопросы, принимают заявки и берут на себя
+            рутину в переписке с клиентами. Ниже — реальные проекты: можно
+            открыть бота в Telegram и посмотреть исходный код.
+          </p>
+          <div class="buttons">
+            <a class="btn" href="index.html#contacts">Обсудить бота →</a
+            ><a class="btn outline" href="index.html">← На главную</a>
+          </div>
+        </div>
+      </section>
+      <section id="bots">
+        <div class="wrap">
+          <h2>Проекты</h2>
+          <p class="sub">
+            Новые боты добавляются сюда же, отдельными карточками.
+          </p>
+          <!-- Следующий бот — ещё один .project-card внутри .projects-grid -->
+          <div class="projects-grid">
+            <div class="project-card">
+              <a
+                class="project-image"
+                href="https://t.me/omarchy_expert_bot"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img
+                  alt="Диалог с ботом Omarchy Expert: вопрос про смену темы и ответ со ссылкой на главу «Темы»"
+                  src="pictures/bot-case.svg"
+                  width="400"
+                  height="360"
+              /></a>
+              <a
+                href="https://t.me/omarchy_expert_bot"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <strong>Omarchy Expert — Telegram-бот по документации</strong>
+              </a>
+              <a
+                href="https://t.me/omarchy_expert_bot"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <h2>Ответы по мануалу Omarchy со ссылкой на главу</h2>
+              </a>
+              <p>Telegram-бот с ответами по официальному мануалу Omarchy</p>
+              <p>
+                Русскоязычный бот по документации Omarchy (50 глав с
+                ru.omarchy.org). Сначала он ищет ответ в локальной базе мануала:
+                скорит главы, учитывает синонимы и при необходимости берёт
+                оглавление. Claude Haiku отвечает строго по найденным фрагментам
+                и ссылается на главы. Если в мануале ответа нет, бот честно об
+                этом говорит, а не выдумывает настройки.
+              </p>
+              <p>
+                Стек: Python 3.12, aiogram 3, Claude Haiku, мануал в Markdown,
+                systemd user-service с автоперезапуском.
+              </p>
+              <a
+                href="https://github.com/germakov/omarchy-expert"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><p>Исходный код на GitHub</p>
+              </a>
+              <a
+                href="https://t.me/omarchy_expert_bot"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><p><b>Открыть бота в Telegram ↗</b></p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        © <span id="year"></span> Герман Ермаков. Разработка сайтов и
+        Telegram-ботов.
+      </div>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
