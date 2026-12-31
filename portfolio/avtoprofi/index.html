@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="АвтоПрофи — демонстрационный сайт автосервиса. Диагностика, техническое обслуживание и ремонт автомобилей."
+    />
+    <meta name="theme-color" content="#17191D" />
+    <title>АвтоПрофи — автосервис и ремонт автомобилей</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#home" aria-label="АвтоПрофи — главная">
+          <span class="logo__icon">A</span>
+          <span>АВТО<span class="text-accent">ПРОФИ</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav" id="navigation" aria-label="Основная навигация">
+          <a href="#services">Услуги</a>
+          <a href="#advantages">Преимущества</a>
+          <a href="#process">Как работаем</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a class="header__phone" href="#contacts">Записаться</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              АВТОСЕРВИС · ДИАГНОСТИКА · РЕМОНТ
+            </p>
+
+            <h1>
+              Ваш автомобиль.<br />
+              <span class="text-accent">Наша забота.</span>
+            </h1>
+
+            <p class="hero__description">
+              Помогаем поддерживать автомобиль в отличном состоянии. От
+              планового обслуживания до сложного ремонта.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--primary" href="#contacts">
+                Записаться на сервис
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="button button--secondary" href="#services">
+                Наши услуги
+              </a>
+            </div>
+
+            <div class="hero__note">
+              <span class="status-dot"></span>
+              Понятный подход к обслуживанию автомобиля
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero__visual-frame">
+              <div class="hero__visual-label">AUTO SERVICE / 01</div>
+              <div class="car-graphic">
+                <div class="car-graphic__roof"></div>
+                <div class="car-graphic__body"></div>
+                <div class="car-graphic__window"></div>
+                <div class="car-graphic__wheel car-graphic__wheel--left"></div>
+                <div class="car-graphic__wheel car-graphic__wheel--right"></div>
+                <div class="car-graphic__light"></div>
+              </div>
+              <div class="hero__visual-caption">
+                <span>ТЕХНИЧЕСКОЕ ОБСЛУЖИВАНИЕ</span>
+                <span class="text-accent">АП / 2026</span>
+              </div>
+            </div>
+            <div class="hero__accent-square"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow__line"></span>
+                ЧТО МЫ ДЕЛАЕМ
+              </p>
+              <h2>Услуги <span class="text-accent">автосервиса</span></h2>
+            </div>
+            <p class="section-heading__description">
+              Основные направления обслуживания и ремонта автомобиля в одном
+              месте.
+            </p>
+          </div>
+
+          <div class="services__grid">
+            <article class="service-card">
+              <span class="service-card__number">01</span>
+              <div class="service-card__icon" aria-hidden="true">⌕</div>
+              <h3>Диагностика</h3>
+              <p>
+                Проверка систем автомобиля и поиск возможных неисправностей.
+              </p>
+              <a href="#contacts" class="service-card__link">
+                Записаться <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="service-card">
+              <span class="service-card__number">02</span>
+              <div class="service-card__icon" aria-hidden="true">⚙</div>
+              <h3>Техническое обслуживание</h3>
+              <p>Замена масла, фильтров и расходных материалов.</p>
+              <a href="#contacts" class="service-card__link">
+                Записаться <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="service-card">
+              <span class="service-card__number">03</span>
+              <div class="service-card__icon" aria-hidden="true">◈</div>
+              <h3>Тормозная система</h3>
+              <p>Проверка состояния тормозов и замена изношенных деталей.</p>
+              <a href="#contacts" class="service-card__link">
+                Записаться <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article class="service-card">
+              <span class="service-card__number">04</span>
+              <div class="service-card__icon" aria-hidden="true">⌁</div>
+              <h3>Ремонт двигателя</h3>
+              <p>Диагностика неисправностей и ремонт по согласованию.</p>
+              <a href="#contacts" class="service-card__link">
+                Записаться <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="advantages section" id="advantages">
+        <div class="container advantages__inner">
+          <div class="advantages__content">
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              НАШ ПОДХОД
+            </p>
+            <h2>
+              Ремонт без <span class="text-accent">неприятных сюрпризов</span>
+            </h2>
+            <p class="advantages__description">
+              Важно не только устранить неисправность, но и объяснить, что
+              происходит с автомобилем и какие работы действительно нужны.
+            </p>
+
+            <div class="advantages__list">
+              <div class="advantage-item">
+                <span class="advantage-item__check">✓</span>
+                <div>
+                  <h3>Согласование до начала работ</h3>
+                  <p>Перечень работ и стоимость обсуждаются заранее.</p>
+                </div>
+              </div>
+
+              <div class="advantage-item">
+                <span class="advantage-item__check">✓</span>
+                <div>
+                  <h3>Понятные объяснения</h3>
+                  <p>
+                    Рассказываем о выявленных неисправностях простым языком.
+                  </p>
+                </div>
+              </div>
+
+              <div class="advantage-item">
+                <span class="advantage-item__check">✓</span>
+                <div>
+                  <h3>Внимание к деталям</h3>
+                  <p>
+                    Учитываем состояние автомобиля и рекомендации по
+                    обслуживанию.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="advantages__visual" aria-hidden="true">
+            <div class="advantages__panel">
+              <span class="advantages__panel-label">НАШ ПРИНЦИП</span>
+              <div class="advantages__symbol">✓</div>
+              <p>
+                Сначала объясняем.<br /><span class="text-accent"
+                  >Затем ремонтируем.</span
+                >
+              </p>
+              <span class="advantages__panel-footer">АВТОПРОФИ / СЕРВИС</span>
+            </div>
+            <div class="advantages__decoration"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section" id="process">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">
+                <span class="eyebrow__line"></span>
+                ВСЁ ПРОСТО
+              </p>
+              <h2>Как мы <span class="text-accent">работаем</span></h2>
+            </div>
+            <p class="section-heading__description">
+              Четыре понятных шага от обращения до выдачи автомобиля.
+            </p>
+          </div>
+
+          <div class="process__grid">
+            <article class="process-step">
+              <span class="process-step__number">01</span>
+              <h3>Заявка</h3>
+              <p>Вы оставляете заявку и описываете проблему.</p>
+            </article>
+            <article class="process-step">
+              <span class="process-step__number">02</span>
+              <h3>Диагностика</h3>
+              <p>Проверяем автомобиль и определяем причину неисправности.</p>
+            </article>
+            <article class="process-step">
+              <span class="process-step__number">03</span>
+              <h3>Согласование</h3>
+              <p>Обсуждаем работы, сроки и стоимость до начала ремонта.</p>
+            </article>
+            <article class="process-step">
+              <span class="process-step__number">04</span>
+              <h3>Результат</h3>
+              <p>Выполняем согласованные работы и сообщаем о результате.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contacts">
+        <div class="container contact__inner">
+          <div class="contact__content">
+            <p class="eyebrow">
+              <span class="eyebrow__line"></span>
+              ЕСТЬ ВОПРОС?
+            </p>
+            <h2>
+              Пора уделить автомобилю <span class="text-accent">внимание</span>
+            </h2>
+            <p>
+              Оставьте контактные данные и укажите, какая услуга вас интересует.
+            </p>
+
+            <div class="contact__details">
+              <div>
+                <span class="contact__detail-label">ТЕЛЕФОН</span>
+                <span>Демонстрационные данные</span>
+              </div>
+              <div>
+                <span class="contact__detail-label">АДРЕС</span>
+                <span>Адрес указывается заказчиком</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <h3>Запись в автосервис</h3>
+            <p class="contact-form__note">
+              Демонстрационная форма — данные никуда не отправляются.
+            </p>
+
+            <label for="name">Ваше имя</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Как к вам обращаться?"
+              autocomplete="name"
+              required
+            />
+
+            <label for="phone">Телефон</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              placeholder="+7 (___) ___-__-__"
+              autocomplete="tel"
+              required
+            />
+
+            <label for="service">Какая услуга нужна?</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Выберите услугу</option>
+              <option value="diagnostics">Диагностика</option>
+              <option value="maintenance">Техническое обслуживание</option>
+              <option value="brakes">Тормозная система</option>
+              <option value="engine">Ремонт двигателя</option>
+              <option value="other">Другая услуга</option>
+            </select>
+
+            <button
+              class="button button--primary contact-form__submit"
+              type="submit"
+            >
+              Отправить заявку <span aria-hidden="true">↗</span>
+            </button>
+
+            <p class="contact-form__disclaimer">
+              Учебный проект. Не вводите реальные персональные данные.
+            </p>
+            <p
+              class="contact-form__message"
+              id="form-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a class="logo" href="#home">
+          <span class="logo__icon">A</span>
+          <span>АВТО<span class="text-accent">ПРОФИ</span></span>
+        </a>
+        <p>Демонстрационный проект для портфолио веб-разработчика.</p>
+        <a href="#home" class="footer__top">Наверх ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
