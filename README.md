@@ -10,7 +10,7 @@ it-portfolio — персональный сайт-портфолио для п�
 
 **[Посмотреть сайт](https://germakov.pro)**
 
-Дополнительно сайт доступен на GitHub Pages: **[germakov.github.io/it-portfolio](https://germakov.github.io/it-portfolio/)**
+Демо проектов встроены в сайт и открываются по относительным путям `/portfolio/<проект>/` — сайт можно разместить на любом хостинге без правки ссылок.
 
 ## ✨ Возможности
 
@@ -49,6 +49,11 @@ it-portfolio/
 │   ├── autoprofi.png
 │   ├── festo.png
 │   └── photo.svg
+├── portfolio/       # Встроенные демо-проекты (открываются по относительным ссылкам)
+│   ├── ecoflow_landing/
+│   ├── ohrana-center/
+│   ├── avtoprofi/
+│   └── festo/
 └── README.md        # Описание проекта
 ```
 
